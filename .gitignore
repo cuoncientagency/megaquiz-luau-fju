@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+worker/assets.generated.js
+vercel/schema.generated.js
+.vercel/
+.npm/
+dados/

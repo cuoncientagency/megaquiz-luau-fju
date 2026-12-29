@@ -1,0 +1,29 @@
+{
+  "name": "luau-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:vercel": "node scripts/build-vercel.mjs",
+    "dev": "node scripts/preview.mjs",
+    "start": "node server/index.js",
+    "pretest": "npm run build && npm run build:vercel",
+    "test": "node --test",
+    "load-test": "npm run build:vercel && node scripts/carga.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/outfit": "^5.3.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "esbuild": "^0.28.2",
+    "gsap": "^3.15.1",
+    "miniflare": "^4.20260730.0",
+    "qrcode": "^1.5.4",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0"
+  }
+}
